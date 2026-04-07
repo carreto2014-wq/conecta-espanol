@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Español - Aprende Español de Forma Natural</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primario: '#E63946', // Rojo vibrante
+                        secundario: '#457B9D', // Azul confianza
+                        claro: '#F1FAEE', // Fondo claro
+                        oscuro: '#1D3557', // Azul oscuro
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .texto-sombra {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .tarjeta-sombra {
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.07), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+        }
+    </style>
+</head>
+<body class="bg-claro text-oscuro font-sans">
+
+    <!-- Navegación -->
+    <nav class="bg-white/90 backdrop-blur-sm fixed w-full z-50 tarjeta-sombra">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fa fa-comments text-primario text-2xl"></i>
+                <span class="text-2xl font-bold text-oscuro">Conecta<span class="text-primario">Español</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#como-funciona" class="font-medium hover:text-primario transition-colors">Cómo Funciona</a>
+                <a href="#metodo" class="font-medium hover:text-primario transition-colors">Nuestro Método</a>
+                <a href="#niveles" class="font-medium hover:text-primario transition-colors">Niveles</a>
+                <select id="selector-idioma" class="bg-claro border border-gray-200 rounded-lg px-3 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-primario/50">
+                    <option value="es">Español</option>
+                    <option value="en">English</option>
+                    <option value="de">Deutsch</option>
+                    <option value="fr">Français</option>
+                    <option value="zh">中文</option>
+                    <option value="ja">日本語</option>
+                </select>
+            </div>
+            <button class="bg-primario hover:bg-primario/90 text-white font-bold py-2 px-6 rounded-full transition-all transform hover:scale-105">
+                Empieza Gratis
+            </button>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <header class="pt-32 pb-20 md:pt-40 md:pb-32 bg-gradient-to-br from-claro via-white to-secundario/10">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-bold leading-tight texto-sombra mb-6">
+                    Aprende Español.<br>Conéctate con el Mundo.
+                </h1>
+                <p class="text-lg md:text-xl text-oscuro/80 mb-8 max-w-lg mx-auto md:mx-0">
+                    Método interactivo y cultural diseñado para europeos y asiáticos. Fácil, efectivo y adaptado a ti.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <button class="bg-primario hover:bg-primario/90 text-white font-bold py-3 px-8 rounded-full text-lg transition-all transform hover:scale-105 tarjeta-sombra">
+                        Tu Primera Lección Gratis
+                    </button>
+                    <button class="bg-white hover:bg-gray-50 text-oscuro font-bold py-3 px-8 rounded-full text-lg border border-gray-200 transition-all tarjeta-sombra">
+                        <i class="fa fa-play-circle mr-2 text-primario"></i> Ver Cómo Funciona
+                    </button>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="rounded-3xl overflow-hidden tarjeta-sombra border-8 border-white">
+                    <img src="https://picsum.photos/id/325/600/400" alt="Estudiantes de diferentes culturas practicando español" class="w-full h-auto">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl tarjeta-sombra max-w-xs">
+                    <div class="flex items-center gap-3">
+                        <div class="flex -space-x-2">
+                            <img src="https://picsum.photos/id/1012/40/40" class="w-10 h-10 rounded-full border-2 border-white" alt="Usuario">
+                            <img src="https://picsum.photos/id/1027/40/40" class="w-10 h-10 rounded-full border-2 border-white" alt="Usuario">
+                            <img src="https://picsum.photos/id/1025/40/40" class="w-10 h-10 rounded-full border-2 border-white" alt="Usuario">
+                        </div>
+                        <p class="text-sm font-medium">+5.000 estudiantes ya se conectaron</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Cómo Funciona -->
+    <section id="como-funciona" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,3vw,3rem)] font-bold text-center mb-16">Aprender español es fácil con nuestro método</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-claro p-8 rounded-2xl tarjeta-sombra text-center transition-transform hover:transform hover:scale-105">
+                    <div class="w-16 h-16 bg-primario/10 text-primario rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa fa-user-circle text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">1. Personaliza tu ruta</h3>
+                    <p class="text-oscuro/70">Nuestra IA detecta tu nivel y objetivos. Aprende lo que necesitas, cuando lo necesitas.</p>
+                </div>
+                <div class="bg-claro p-8 rounded-2xl tarjeta-sombra text-center transition-transform hover:transform hover:scale-105">
+                    <div class="w-16 h-16 bg-primario/10 text-primario rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa fa-globe text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">2. Inmersión Cultural</h3>
+                    <p class="text-oscuro/70">Más que gramática: música, cine y tradiciones. Aprende el idioma viviendo la cultura.</p>
+                </div>
+                <div class="bg-claro p-8 rounded-2xl tarjeta-sombra text-center transition-transform hover:transform hover:scale-110">
+                    <div class="w-16 h-16 bg-primario/10 text-primario rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa fa-comments-o text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">3. Practica y Avanza</h3>
+                    <p class="text-oscuro/70">Ejercicios interactivos y práctica de voz con retroalimentación inmediata. Ve tu progreso día a día.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Planes -->
+    <section id="niveles" class="py-20 bg-claro">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,3vw,3rem)] font-bold text-center mb-4">Comienza tu viaje hoy mismo</h2>
+            <p class="text-center text-oscuro/70 max-w-2xl mx-auto mb-16 text-lg">Prueba las primeras lecciones gratis y descubre por qué Conecta Español es la forma más natural de aprender.</p>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Plan Gratis -->
+                <div class="bg-white p-8 rounded-2xl tarjeta-sombra border-2 border-transparent hover:border-secundario/30 transition-all">
+                    <h3 class="text-2xl font-bold mb-2">Inicio</h3>
+                    <p class="text-oscuro/70 mb-6">Perfecto para probar y empezar</p>
+                    <p class="text-4xl font-bold mb-6">Gratis</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2"><i class="fa fa-check text-green-500"></i> 5 lecciones iniciales completas</li>
+                        <li class="flex items-center gap-2"><i class="fa fa-check text-green-500"></i> Ejercicios básicos de vocabulario</li>
+                        <li class="flex items-center gap-2"><i class="fa fa-check text-green-500"></i> Acceso a la comunidad</li>
+                    </ul>
+                    <button class="w-full bg-secundario/10 hover:bg-secundario/20 text-secundario font-bold py-3 rounded-xl transition-colors">
+                        Comenzar Ahora
+                    </button>
+                </div>
+
+                <!-- Plan Premium -->
+                <div class="bg-white p-8 rounded-2xl tarjeta-sombra border-2 border-primario relative overflow-hidden">
+                    <div class="absolute top-4 right-4 bg-primario text-white text-xs font-bold px-3 py-1 rounded-full">POPULAR</div>
+                    <h3 class="text-2xl font-bold mb-2">Conecta Premium</h3>
+                    <p class="text-oscuro/70 mb-6">Todo lo necesario para dominar el idioma</p>
+                    <p class="text-4xl font-bold mb-6">19,90€ <span class="text-sm font-normal text-oscuro/70">/ mes</span></p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2"><i class="fa fa-check text-green-500"></i> Acceso a todos los niveles (A1-C2)</li>
+                        <li class="flex items-center gap-2"><i class="fa fa-check text-green-500"></i> Asistente de IA 24/7</li>
+                        <li class="flex items-center gap-2"><i class="fa fa-check text-green-500"></i> Biblioteca cultural completa</li>
+                        <li class="flex items-center gap-2"><i class="fa fa-check text-green-500"></i> Certificados de finalización</li>
+                        <li class="flex items-center gap-2"><i class="fa fa-check text-green-500"></i> Español para Negocios y Viajes</li>
+                    </ul>
+                    <button class="w-full bg-primario hover:bg-primario/90 text-white font-bold py-3 rounded-xl transition-colors">
+                        Obtener Suscripción
+                    </button>The code has been successfully processed and is ready.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="bg-oscuro text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center gap-2 mb-6 md:mb-0">
+                    <i class="fa fa-comments text-primario text-2xl"></i>
+                    <span class="text-2xl font-bold">ConectaEspañol</span>
+                </div>
+                <div class="flex gap-6 text-xl">
+                    <a href="#" class="hover:text-primario transition-colors"><i class="fa fa-instagram"></i></a>
+                    <a href="#" class="hover:text-primario transition-colors"><i class="fa fa-youtube-play"></i></a>
+                    <a href="#" class="hover:text-primario transition-colors"><i class="fa fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="border-t border-white/20 mt-8 pt-8 text-center text-white/70 text-sm">
+                &copy; 2026 ConectaEspañol. Conectando culturas a través del idioma.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para interacciones básicas -->
+    <script>
+        // Ejemplo de interacción para el selector de idioma
+        document.getElementById('selector-idioma').addEventListener('change', function() {
+            const idioma = this.value;
+            console.log('Idioma seleccionado:', idioma);
+            // Aquí se integraría la lógica completa de traducción de la interfaz
+            alert(`Idioma seleccionado: ${idioma}. La interfaz se adaptará pronto.`);
+        });
+
+        // Scroll suave para enlaces de navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
